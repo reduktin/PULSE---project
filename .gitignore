@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+pulse.sqlite3
+pulse.sqlite3-*
+.DS_Store
